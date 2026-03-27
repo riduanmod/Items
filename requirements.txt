@@ -1,0 +1,5 @@
+Flask==2.3.2
+requests==2.31.0
+protobuf==4.25.1
+pycryptodome==3.20.0
+urllib3
